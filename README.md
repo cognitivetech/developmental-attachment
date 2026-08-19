@@ -9,7 +9,7 @@
 ### Developmental Theory
 - [Development; Chakra System] [**Eastern body, Western mind** : psychology and the chakra system as a path to the self](https://www.amazon.com/Eastern-Body-Western-Mind-Psychology/dp/1587612259/?&tag=cognitivetech-20) 2004. Anodea Judith
 - [Development; NARM] [**The Practical Guide for Healing Developmental Trauma** : Using the NeuroAffective Relational Model to Address Adverse Childhood Experiencesand Resolve Complex Trauma](https://www.amazon.com/Practical-Guide-Healing-Developmental-Trauma/dp/1623174538/?&tag=cognitivetech-20) 2022. Laurence Heller and Brad Kam
-- [Development; Trauma] **Nurturing Resilience** : Helping Clients Move Forward from Developmental Trauma](https://www.amazon.com/Nurturing-Resilience-audiobook/dp/B07M6269JD/?&tag=cognitivetech-20) 2018. Kathy L. Kain, Stephen J. Terrell\
+- [Development; Trauma] [**Nurturing Resilience** : Helping Clients Move Forward from Developmental Trauma](https://www.amazon.com/Nurturing-Resilience-audiobook/dp/B07M6269JD/?&tag=cognitivetech-20) 2018. Kathy L. Kain, Stephen J. Terrell\
 
 ### Internal Family Systems
 - [IFS] [**No Bad Parts: Healing Trauma and Restoring Wholeness with the Internal Family Systems Model**](https://www.amazon.com/No-Bad-Parts-Restoring-Wholeness/dp/1683646681)
